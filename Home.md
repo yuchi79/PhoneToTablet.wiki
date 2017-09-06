@@ -1,0 +1,1 @@
+get the phone notification transfer to tablet notification through parse server
